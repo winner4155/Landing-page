@@ -1,0 +1,193 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* HEADER */
+.line1{
+    padding: 15px 60px;
+}
+
+.line1 > div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo img{
+    width: 180px;
+}
+
+/* NAVIGATION */
+ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #222;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+ul li a:hover{
+    color: #0f9d8a;
+}
+
+/* BUTTONS */
+.head{
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.head button{
+    padding: 10px 25px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #0f9d8a;
+    color: white;
+}
+
+.head h2{
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* HERO SECTION */
+.span1{
+    padding: 80px 60px;
+}
+
+.span1 h1{
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.span2{
+    color: #0f9d8a;
+}
+
+.span1 h3{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: normal;
+    color: #666;
+}
+
+/* HERO BUTTON */
+.button1{
+    margin-left: 60px;
+}
+
+.button1 button{
+    background-color: #0f9d8a;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* PARTNER LOGOS */
+.image2{
+    display: inline-block;
+    margin: 30px 15px;
+}
+
+.image2 img{
+    width: 100px;
+    transition: 0.3s;
+}
+
+.image2 img:hover{
+    transform: scale(1.1);
+}
+
+/* ABOUT SECTION */
+.about-us-text{
+    width: 50%;
+    padding: 60px;
+}
+
+.about-us-text h1{
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.about-us-text p{
+    line-height: 1.8;
+    color: #666;
+    font-size: 18px;
+}
+
+/* LEARN MORE BUTTON */
+.button2{
+    padding-left: 60px;
+    margin-top: 20px;
+}
+
+.button2 button{
+    background-color: #0f9d8a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* NURSE IMAGE */
+.image3{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.image3 img{
+    width: 350px;
+    border-radius: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .line1 > div{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .span1{
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .span1 h1{
+        font-size: 35px;
+    }
+
+    .about-us-text{
+        width: 100%;
+        padding: 30px;
+    }
+
+    .button1{
+        margin-left: 0;
+        text-align: center;
+    }
+}

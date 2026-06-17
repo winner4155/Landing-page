@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Travel Reservation Form</title>
+</head>
+<body>
+
+    <h1>Travel reservation form</h1>
+    <p><em>* denotes mandatory</em></p>
+
+    <form action="#" method="post">
+        <!-- Full name -->
+        <label for="fullname">Full name*:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="FirstName LastName" required><br><br>
+
+        <!-- Email address -->
+        <label for="email">Email address*:</label><br>
+        <input type="email" id="email" name="email" placeholder="EMAIL_ADDRESS" required><br><br>
+
+        <!-- Select Tour Package -->
+        <label for="tour">Select Tour Package*:</label><br>
+        <select id="tour" name="tour" required>
+            <option value="Goa">Goa</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Rajasthan">Rajasthan</option>
+            <option value="Himachal">Himachal</option>
+        </select><br><br>
+
+        <!-- Arrival date -->
+        <label for="arrival">Arrival date*:</label><br>
+        <input type="date" id="arrival" name="arrival" required><br><br>
+
+        <!-- Number of persons -->
+        <label for="persons">Number of persons*:</label><br>
+        <input type="number" id="persons" name="persons" min="1" required><br><br>
+
+        <!-- What would you want to avail? (Checkboxes) -->
+        <label>What would you want to avail?*</label><br>
+        <input type="checkbox" id="boarding" name="avail" value="Boarding">
+        <label for="boarding">Boarding</label><br>
+        <input type="checkbox" id="fooding" name="avail" value="Fooding">
+        <label for="fooding">Fooding</label><br>
+        <input type="checkbox" id="sightseeing" name="avail" value="Sight seeing">
+        <label for="sightseeing">Sight seeing</label><br><br>
+
+        <!-- Discount Coupon code -->
+        <label for="coupon">Discount Coupon code:</label><br>
+        <input type="text" id="coupon" name="coupon"><br><br>
+
+        <!-- Terms and conditions (Radio) -->
+        <label>Terms and conditions*</label><br>
+        <input type="radio" id="agree" name="terms" value="agree" required>
+        <label for="agree">I agree</label><br>
+        <input type="radio" id="disagree" name="terms" value="disagree" required>
+        <label for="disagree">I disagree</label><br><br>
+
+        <!-- Submit button -->
+        <button type="submit">Complete reservation</button>
+    </form>
+</body>
+</html>

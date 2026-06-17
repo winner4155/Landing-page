@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  width: 100%;
+  height: 50px;
+  padding: 50px;
+  gap: 50px;
+  background-color: white;
+  position: fixed;
+  text-align: center;
+  
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: white;
+color: black;
+line-height: normal;
+}
+
+
+ header img {
+border-radius: none;
+object-fit: cover;
+ }
+
+ /* HERO SECTION */
+.hero-section {
+background: linear-gradient(135deg,#fff5e6 0%, #ffffff 100%);
+text-align: center;
+display: flex;
+gap: 2rem;
+flex-wrap: wrap;
+margin-top: 70px;
+align-items: center;
+justify-content: space-between;
+width: 100%;
+margin: 30px 10px;
+padding: 2rem 5%;
+}
+
+.content {
+display: flex;
+flex: 1;
+min-width: 280px;
+flex-direction: column;
+gap: 10px;
+justify-content: flex-start;
+}
+
+.text {
+  font-family: sans-serif;
+  font-size: 25px;
+  color: firebrick;
+}
+
+ .text2 {
+  margin-left: 0px;
+  font-family: sans-serif;
+  font-size: 60px;
+  color: firebrick;
+  font-weight: 700;
+  line-height: 1.05;
+ }
+
+ header .bi-geo-alt {
+font-size: larger;
+color: firebrick;
+ }
+
+ header p {
+display: inline;
+font-weight: 500;
+
+ }
+
+.text3 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px;
+ margin-left: 50px;
+ color: firebrick;
+ font-weight: 500;
+ font-size: 1.3rem;
+}
+
+.button {
+  display: flex;
+  gap: 16px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-self: flex-start;
+  margin-left: 50px;
+  margin-top: 0.5rem;
+}
+
+.btn1 {
+display: flex;
+color: white;
+padding: 40px 40px;
+border-radius: 15px;
+border: none;
+background-color: firebrick;
+}
+ 
+.right {
+  display: flex;
+  align-items: flex-start;
+  justify-content: end;
+  flex-direction: column;
+}
+
+#menu section {
+margin: auto;
+margin-top: 50px;
+width: 70%;
+padding-top: 3rem 5%;
+display: flex;
+flex-direction: column;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+border-radius: 20px;
+border: 20px;
+object-fit: contain;
+text-align: center;
+}
+
+#menu-div1 {
+  color: firebrick;
+  font-size: 40px;
+  font-family: sans-serif;
+  font-weight: 200;
+  text-align: center;
+
+}
+ .grid-container {
+  display: flex;
+  width: 100%;
+ }
+
+ #image-div {
+  display: grid;
+  margin: 20px;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+grid-auto-rows: 200px;
+justify-content: center;
+object-fit: cover;
+border-radius: 20px;
+width: 100%;
+
+ }
+.menu-card {
+  color: firebrick;
+  font-size: 20px;
+  font-family: sans-serif;
+  font-weight: 100;
+}
+.menu2 {
+  color: white;
+  background-color: firebrick;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 30;
+  font-family: sans-serif;
+  border-radius: 10px;
+  justify-content: 
+}
+
+.image2 {
+  object-fit: contain;
+  object-position: 20px;
+  display: flex;
+  justify-content: left;
+  margin: 20px;
+  margin-right: 20px;
+}
+.order1 {
+  justify-content: right;
+  background-color: firebrick;
+  color: white;
+  font-size: 50px;
+  margin-left: 20px;
+  font-family: sans-serif;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nav ul {
+display: flex;
+list-style: none;
+gap: 25px;
+flex-wrap: wrap;
+
+ }
+
+ nav a {
+text-decoration: none;
+color: black;
+font-weight: 600;
+transition: 0.3s;
+
+ }
+
+ nav a: hover {
+    background-color: #f2f2f2;
+    color: firebrick;
+
+ }
+
+ .cart {
+  background: transparent;
+  padding: 8px 12px;
+  border-radius: 50%;
+  color: firebrick;
+ }
+
+ .cart i {
+  font-size: larger;
+ }
+
+ /* HERO SECTION */
+
+ 
+
+ main + h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 20px 0;
+  color: darkslategray;
+
+ }
+
+ /* DELIVERY/PICKUP */
+
+ section :nth-of-type(2) h3 {
+
+  text-align: center;
+  font-size: larger;
+  margin: 30px 0 15px;
+ }
+
+ h3 .img {
+text-align: left;
+max-width: 80%;
+display: inline-block;
+ }
+
+ .discover-title {
+  font-weight: 600;
+  font-size: larger;
+  margin-bottom: 1rem;
+  letter-spacing: normal;
+ }
+ 
+ discover menu {
+display: grid;
+  padding: 20px;
+  text-align: center;
+ }
+ 
+  .container {
+    display: grid;
+    grid-template-columns: 150px 150px;
+    grid-template-rows: 200px 200px;
+  }

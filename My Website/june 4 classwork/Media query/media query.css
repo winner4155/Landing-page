@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ html {
+    scroll-behavior: smooth;
+ }
+
+ header {
+    height: 15vh;
+    background-color: white;
+    top: 0;
+    position: sticky;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+ }
+{}
+
+
+/* Basis syntax
+@media(condition){css code} */
+ 
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+     text-decoration: none;
+     font-size: 20px;
+     color: black;
+}
+
+.icon {
+     font-size: 30px;
+     display: none;
+}
+
+
+/*Hero section  */
+#herosection {
+   height: 100vh;
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-image: url(./class\ image.png);
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   color: white;
+}
+
+#herosection h1 {
+    font-size: 5vw;
+}
+
+#herosection p {
+    font-size: 3vw;
+}
+
+#herosection button {
+    border: none;
+    background: linear-gradient(to right, grey, white, navy);
+    padding: 15px 40px;
+    font-weight: 800;
+    border-radius: 5px;
+}
+
+/* About us */
+#About h1 {
+    text-align: center;
+    padding: 10px 0px;
+}
+#AboutUs {
+    display: flex;
+    gap: 50px;
+    padding: 0px 40px;
+}
+
+#AboutUs article {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+#AboutUs button {
+    background: linear-gradient(to left,grey,navy,grey);
+    width: 10%;
+    border: none;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1000px){
+    nav a {
+        display: none;
+    }
+    .icon{
+    display: block;  
+    }
+    #herosection{
+        background-size: contain;
+        background-position: center;
+    }
+
+    /* About */
+    #About section {
+display: flex;
+flex-direction: column;
+gap: 5px;
+    }
+
+    #About img {
+         width: 100%;
+    }
+    #About article p {
+        text-align: justify;
+        font-weight: 800;
+        font-size: 20px;
+   }
+    #About button {
+        width: 30vw;
+    }
+
+    #About article {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+
+@media only screen and (max-width: 500px){
+        header{
+            background-color: blue;
+            
+        }
+        #herosection{
+            background-size: contain;
+            background-position: center;
+         }
+
+
+    }
+@media only screen and (max-width: 300px){
+        header{
+            background-color: red;
+            background-size: cover;
+        }
+    }
+}
